@@ -4,7 +4,7 @@
 DocuMind AI is a Streamlit-based Generative AI application that allows users to upload PDF documents, extract information, generate summaries, and ask questions using Retrieval-Augmented Generation (RAG).
  
 The application uses LangChain, ChromaDB, and an OpenAI-compatible Generative AI API to retrieve relevant document information and generate context-aware responses.
- 
+
 ---
  
 ## 🚀 Features
